@@ -26,6 +26,10 @@ features:
 
 <div class="article-grid">
   <div class="article-card">
+    <a href="./articles/project-dev-modeling">Project Dev 业务建模原理，如何让 Agent 对项目的理解持续可信</a>
+    <p>从证据校验、规则场景到版本匹配与并发发布，理解 Project Dev 如何维护可信的业务模型。</p>
+  </div>
+  <div class="article-card">
     <a href="./articles/sentry">Sentry 基本原理</a>
     <p>从错误捕获到 Source Map、Issue 分组、性能追踪和 Session Replay，理解 Sentry 的完整链路。</p>
   </div>

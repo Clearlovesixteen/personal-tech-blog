@@ -25,6 +25,7 @@
 
 | 文档 | 内容简介 |
 | --- | --- |
+| [Project Dev 业务建模原理](https://clearlovesixteen.github.io/personal-tech-blog/articles/project-dev-modeling) | 证据校验、规则场景、版本匹配与并发发布，维护可信的业务模型 |
 | [Neo4j 知识图谱和 Graph RAG](https://clearlovesixteen.github.io/personal-tech-blog/articles/neo4j-graph-rag) | 从关系建模、实体消歧到局部与全局查询，理解 Graph RAG 的应用边界 |
 | [前端领域 Workflow 与 AI 结合的深度技术分享](https://clearlovesixteen.github.io/personal-tech-blog/articles/frontend-workflow-ai-deep) | 系统说明前端如何参与并主导 Workflow 与 AI 系统建设 |
 | [浅谈前端领域 WorkFlow 与 AI 的结合](https://clearlovesixteen.github.io/personal-tech-blog/articles/frontend-workflow-ai) | 从可编排流程、协议解析和运行链路理解 AI Agent 产品形态 |

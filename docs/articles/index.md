@@ -5,6 +5,7 @@
 ## AI 与知识工程
 
 <div class="article-grid">
+  <div class="article-card"><a href="./project-dev-modeling">Project Dev 业务建模原理，如何让 Agent 对项目的理解持续可信</a><p>从证据校验、规则场景到版本匹配与并发发布，理解 Project Dev 如何维护可信的业务模型。</p></div>
   <div class="article-card"><a href="./neo4j-graph-rag">Neo4j 知识图谱和 Graph RAG</a><p>从关系建模、实体消歧到局部与全局查询，理解 Graph RAG 的价值和应用边界。</p></div>
   <div class="article-card"><a href="./frontend-workflow-ai-deep">前端领域 Workflow 与 AI 结合的深度技术分享</a><p>系统化说明前端如何参与并主导 Workflow + AI 系统建设。</p></div>
   <div class="article-card"><a href="./frontend-workflow-ai">浅谈前端领域 WorkFlow 与 AI 的结合</a><p>从可编排流程、协议解析和运行链路理解 AI Agent 产品形态。</p></div>
